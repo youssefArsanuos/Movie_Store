@@ -1,0 +1,15 @@
+C:\Users\LOQ\Desktop\$\Movie_Store\StoreBusinessLayer\bin\Debug\net8.0\StoreBusinessLayer.deps.json
+C:\Users\LOQ\Desktop\$\Movie_Store\StoreBusinessLayer\bin\Debug\net8.0\StoreBusinessLayer.dll
+C:\Users\LOQ\Desktop\$\Movie_Store\StoreBusinessLayer\bin\Debug\net8.0\StoreBusinessLayer.pdb
+C:\Users\LOQ\Desktop\$\Movie_Store\StoreBusinessLayer\obj\Debug\net8.0\StoreBusinessLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LOQ\Desktop\$\Movie_Store\StoreBusinessLayer\obj\Debug\net8.0\StoreBusinessLayer.AssemblyInfoInputs.cache
+C:\Users\LOQ\Desktop\$\Movie_Store\StoreBusinessLayer\obj\Debug\net8.0\StoreBusinessLayer.AssemblyInfo.cs
+C:\Users\LOQ\Desktop\$\Movie_Store\StoreBusinessLayer\obj\Debug\net8.0\StoreBusinessLayer.csproj.CoreCompileInputs.cache
+C:\Users\LOQ\Desktop\$\Movie_Store\StoreBusinessLayer\obj\Debug\net8.0\StoreBusinessLayer.dll
+C:\Users\LOQ\Desktop\$\Movie_Store\StoreBusinessLayer\obj\Debug\net8.0\refint\StoreBusinessLayer.dll
+C:\Users\LOQ\Desktop\$\Movie_Store\StoreBusinessLayer\obj\Debug\net8.0\StoreBusinessLayer.pdb
+C:\Users\LOQ\Desktop\$\Movie_Store\StoreBusinessLayer\obj\Debug\net8.0\ref\StoreBusinessLayer.dll
+C:\Users\LOQ\Desktop\$\Movie_Store\StoreBusinessLayer\bin\Debug\net8.0\StoreDataLayer.dll
+C:\Users\LOQ\Desktop\$\Movie_Store\StoreBusinessLayer\bin\Debug\net8.0\StoreDataLayer.pdb
+C:\Users\LOQ\Desktop\$\Movie_Store\StoreBusinessLayer\obj\Debug\net8.0\StoreBusinessLayer.csproj.AssemblyReference.cache
+C:\Users\LOQ\Desktop\$\Movie_Store\StoreBusinessLayer\obj\Debug\net8.0\StoreBus.5752CC35.Up2Date

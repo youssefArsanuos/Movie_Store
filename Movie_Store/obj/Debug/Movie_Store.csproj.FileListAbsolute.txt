@@ -1,0 +1,16 @@
+C:\Users\LOQ\Desktop\$\Movie_Store\Movie_Store\obj\Debug\Movie_Store.csproj.AssemblyReference.cache
+C:\Users\LOQ\Desktop\$\Movie_Store\Movie_Store\obj\Debug\Movie_Store.Form1.resources
+C:\Users\LOQ\Desktop\$\Movie_Store\Movie_Store\obj\Debug\Movie_Store.Properties.Resources.resources
+C:\Users\LOQ\Desktop\$\Movie_Store\Movie_Store\obj\Debug\Movie_Store.csproj.GenerateResource.cache
+C:\Users\LOQ\Desktop\$\Movie_Store\Movie_Store\obj\Debug\Movie_Store.csproj.CoreCompileInputs.cache
+C:\Users\LOQ\Desktop\$\Movie_Store\Movie_Store\bin\Debug\Movie_Store.exe.config
+C:\Users\LOQ\Desktop\$\Movie_Store\Movie_Store\bin\Debug\Movie_Store.exe
+C:\Users\LOQ\Desktop\$\Movie_Store\Movie_Store\bin\Debug\Movie_Store.pdb
+C:\Users\LOQ\Desktop\$\Movie_Store\Movie_Store\bin\Debug\MovieStoreBusinessLayer.dll
+C:\Users\LOQ\Desktop\$\Movie_Store\Movie_Store\bin\Debug\MovieStoreDataLayer.dll
+C:\Users\LOQ\Desktop\$\Movie_Store\Movie_Store\bin\Debug\MovieStoreBusinessLayer.pdb
+C:\Users\LOQ\Desktop\$\Movie_Store\Movie_Store\bin\Debug\MovieStoreDataLayer.pdb
+C:\Users\LOQ\Desktop\$\Movie_Store\Movie_Store\obj\Debug\Movie_St.6D1ADD8A.Up2Date
+C:\Users\LOQ\Desktop\$\Movie_Store\Movie_Store\obj\Debug\Movie_Store.exe
+C:\Users\LOQ\Desktop\$\Movie_Store\Movie_Store\obj\Debug\Movie_Store.pdb
+C:\Users\LOQ\Desktop\$\Movie_Store\Movie_Store\obj\Debug\Movie_Store.exe.config

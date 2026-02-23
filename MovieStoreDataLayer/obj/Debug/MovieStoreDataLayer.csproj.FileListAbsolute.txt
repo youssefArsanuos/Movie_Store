@@ -1,0 +1,6 @@
+C:\Users\LOQ\Desktop\$\Movie_Store\MovieStoreDataLayer\bin\Debug\MovieStoreDataLayer.dll
+C:\Users\LOQ\Desktop\$\Movie_Store\MovieStoreDataLayer\bin\Debug\MovieStoreDataLayer.pdb
+C:\Users\LOQ\Desktop\$\Movie_Store\MovieStoreDataLayer\obj\Debug\MovieStoreDataLayer.csproj.AssemblyReference.cache
+C:\Users\LOQ\Desktop\$\Movie_Store\MovieStoreDataLayer\obj\Debug\MovieStoreDataLayer.csproj.CoreCompileInputs.cache
+C:\Users\LOQ\Desktop\$\Movie_Store\MovieStoreDataLayer\obj\Debug\MovieStoreDataLayer.dll
+C:\Users\LOQ\Desktop\$\Movie_Store\MovieStoreDataLayer\obj\Debug\MovieStoreDataLayer.pdb

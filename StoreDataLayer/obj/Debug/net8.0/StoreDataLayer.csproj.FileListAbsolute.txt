@@ -1,0 +1,11 @@
+C:\Users\LOQ\Desktop\$\Movie_Store\StoreDataLayer\bin\Debug\net8.0\StoreDataLayer.deps.json
+C:\Users\LOQ\Desktop\$\Movie_Store\StoreDataLayer\bin\Debug\net8.0\StoreDataLayer.dll
+C:\Users\LOQ\Desktop\$\Movie_Store\StoreDataLayer\bin\Debug\net8.0\StoreDataLayer.pdb
+C:\Users\LOQ\Desktop\$\Movie_Store\StoreDataLayer\obj\Debug\net8.0\StoreDataLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LOQ\Desktop\$\Movie_Store\StoreDataLayer\obj\Debug\net8.0\StoreDataLayer.AssemblyInfoInputs.cache
+C:\Users\LOQ\Desktop\$\Movie_Store\StoreDataLayer\obj\Debug\net8.0\StoreDataLayer.AssemblyInfo.cs
+C:\Users\LOQ\Desktop\$\Movie_Store\StoreDataLayer\obj\Debug\net8.0\StoreDataLayer.csproj.CoreCompileInputs.cache
+C:\Users\LOQ\Desktop\$\Movie_Store\StoreDataLayer\obj\Debug\net8.0\StoreDataLayer.dll
+C:\Users\LOQ\Desktop\$\Movie_Store\StoreDataLayer\obj\Debug\net8.0\refint\StoreDataLayer.dll
+C:\Users\LOQ\Desktop\$\Movie_Store\StoreDataLayer\obj\Debug\net8.0\StoreDataLayer.pdb
+C:\Users\LOQ\Desktop\$\Movie_Store\StoreDataLayer\obj\Debug\net8.0\ref\StoreDataLayer.dll
